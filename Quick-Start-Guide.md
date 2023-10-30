@@ -2,8 +2,8 @@ Make sure Docker and docker-compose are installed. On Windows, the Docker Deskto
 
 If you want to use only locally hosted AI models, edit the following:\
 .env file:
-WORKINGFOLDER=/path/to/pictures\
-WORKINGARTFOLDER=/path/to/cartoon/or/anime/style/pictures
+WORKINGFOLDER=/host/path/to/pictures\
+WORKINGARTFOLDER=/host/path/to/cartoon/or/anime/style/pictures
 
 docker-compose file:\
 Uncomment the `- ./config/:/app/config/` lines for both server and client.
